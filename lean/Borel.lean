@@ -18,6 +18,28 @@ import FinInv.TreeHyp
 import FinInv.TreeUpper
 import FinInv.TreeHypUp
 import FinInv.TreeA
+import FinInv.SpecTreeB
+import FinInv.TreeB
+import FinInv.SpecTreeL
+import FinInv.GenLHgt
+import FinInv.TreeLUn
+import FinInv.TreeLSys
+import FinInv.GenLStep
+import FinInv.TreeLRun
+import FinInv.TreeLMap
+import FinInv.TreeLLaw
+import FinInv.GenPush
+import FinInv.GenThread
+import FinInv.GenLThr
+import FinInv.TreeLBr
+import FinInv.GenLMeet
+import FinInv.TreeLOrd
+import FinInv.TreeLClus
+import FinInv.TreeLTop
+import FinInv.GenLComm
+import FinInv.TreeLMain
+import FinInv.TreeLRefl
+import FinInv.TreeLMainC
 
-/-! Root module of the Lean 4 formalization of Theorem A of "Operators with invariant subspaces do not form a Borel
-set". -/
+/-! Root module of the Lean 4 formalization of Theorems A and E and Corollary B of "Operators with
+invariant subspaces do not form a Borel set". -/

@@ -27,8 +27,9 @@ is analytic; this assertion is `stmt_upper` in `FinInv/SpecTreeUp.lean`. For the
 * `stmt_tree`: a map `S ↦ T_S` of the Cantor space into the quasinilpotent contractions on `ℓ²` that is continuous for
   the operator norm, such that `T_S` has a nontrivial closed invariant subspace if and only if `S` contains an infinite
   branch. This is a part of Theorem E of the paper for the lattice with two elements. That every closed invariant
-  subspace of `T_S` is hyperinvariant is a part of `stmt_tree_hyp` in `FinInv/SpecTreeHyp.lean`. The isomorphism with
-  the lattice `Lat T`, reflexivity, and other finite lattices are not treated.
+  subspace of `T_S` is hyperinvariant is a part of `stmt_tree_hyp` in `FinInv/SpecTreeHyp.lean`. For Theorem E as in the
+  paper, with the isomorphism onto the lattice `Lat T`, reflexivity, and all finite lattices, see `stmt_treeL_paper` in
+  `FinInv/SpecTreeL.lean`.
 * `stmt_borel`: `HasInv` is not a Borel set for the norm topology, and the same holds for the quasinilpotent operators
   in `HasInv`.
 * `normTop`: the norm topology. `stmt_borel_coarser`: the same for every topology on `𝓑(ℓ²)` that is coarser than the

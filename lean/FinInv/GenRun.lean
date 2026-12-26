@@ -4,11 +4,11 @@ import FinInv.SpaceCopies
 /-!
 # Copies and the exclusion for arbitrary finite lattices
 
-The recursion in `FinInv/SpaceRun.lean` is made for lattices whose elements different from `0` and `1` are
-incomparable. This file contains the parts of the theory of the limit operator that do not depend on the form of the
-lattices, for a sequence of arbitrary finite lattices `P_n` and increasing maps `φ_α : P_{n+1} → P_n`. The statements
-and the proofs are those of `FinInv/SpaceRun.lean`, `FinInv/SpaceCopies.lean` and `FinInv/SpaceExcl.lean`, and the
-credits are given there.
+The recursion in `FinInv/SpaceRun.lean` is made for lattices whose elements different from `0` and `1` are incomparable.
+This file contains the parts of the theory of the limit operator that do not depend on the form of the lattices, for a
+sequence of arbitrary finite lattices `P_n` and increasing maps `φ_α : P_{n+1} → P_n`. The statements and the proofs are
+those of `FinInv/SpaceRun.lean`, `FinInv/SpaceCopies.lean` and of `FinInv/SpaceExcl.lean` in the Lean record of
+"Operators with a prescribed space of invariant subspaces", and the credits are given there.
 
 * `GT Sig`: the lattices, the maps, the levels `E_n` over `P_n`, the numbers `λ_n` and the steps, with the properties
   of `next4` (`FinInv/SpaceFam.lean`) that are used. `GT.tw`: the tower (`FinInv/CompLatLimit.lean`). `e : Emt R.tw H`

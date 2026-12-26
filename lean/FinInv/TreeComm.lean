@@ -4,12 +4,12 @@ import FinInv.CompLatKComm
 /-!
 # The commutant for an arbitrary sequence of finite sets and maps
 
-`FinInv/SpaceComm.lean` shows for the recursion of `FinInv/SpaceRun.lean` that every operator that commutes with the
-limit operator `T` belongs to `𝒲(T)`. There the recursion is that of a scheme of finite sets and measures. For the
-results on the commutant the scheme is used only for two limits, which hold for every run. This file contains these
-results, but not those on idempotents and reducing subspaces, for an arbitrary run `R : Run Y Sig ζ`; they are those of
-`FinInv/SpaceComm.lean`, and explanations and sources are given in `FinInv/CompLatKHat.lean` and
-`FinInv/CompLatKComm.lean`.
+`FinInv/SpaceComm.lean` in the Lean record of "Operators with a prescribed space of invariant subspaces" shows for the
+recursion of `FinInv/SpaceRun.lean` that every operator that commutes with the limit operator `T` belongs to `𝒲(T)`.
+There the recursion is that of a scheme of finite sets and measures. For the results on the commutant the scheme is used
+only for two limits, which hold for every run. This file contains these results, but not those on idempotents and
+reducing subspaces, for an arbitrary run `R : Run Y Sig ζ`; they are those of `FinInv/SpaceComm.lean`, and explanations
+and sources are given in `FinInv/CompLatKHat.lean` and `FinInv/CompLatKComm.lean`.
 
 * `tendsto_lam`, `tendsto_io_pj`: the numbers `λ_n` tend to `0`, and `P_n x → x` for the projections `P_n` to `E_n`.
 * `exists_seq_poly`: if `B` commutes with `T` and `‖B‖ ≤ 1`, then `B` is a strong limit of polynomials in `T`.

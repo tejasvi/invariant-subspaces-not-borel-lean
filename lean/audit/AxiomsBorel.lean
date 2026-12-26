@@ -6,6 +6,14 @@ statements. -/
 universe u
 
 #print axioms FinInv.Tree.ThmA.theoremA
+#print axioms FinInv.Tree.CorB.corB_a
+#print axioms FinInv.Tree.CorB.corB_b
+#print axioms FinInv.Tree.CorB.corB_c
+#print axioms FinInv.TreeL.treeL_paper
+#print axioms FinInv.TreeL.treeL
+#print axioms FinInv.TreeL.treeL_paper_ab
+#print axioms FinInv.TreeL.treeL_ab
+#print axioms FinInv.TreeL.treeL_a
 #print axioms FinInv.Tree.tree_operator
 #print axioms FinInv.Tree.Hyp.tree_hyp
 #print axioms FinInv.Tree.not_borel
@@ -58,8 +66,37 @@ universe u
 #print axioms FinInv.Tree.ThmA.exists_code_map
 #print axioms FinInv.Tree.ThmA.reduce
 #print axioms FinInv.Tree.ThmA.not_borel_wot
+#print axioms FinInv.Tree.CorB.not_analytic
+#print axioms FinInv.Tree.CorB.no_choice
+#print axioms FinInv.Tree.CorB.hasInv_of_similar
+#print axioms FinInv.Tree.CorB.analytic_sim
+#print axioms FinInv.TreeL.forcing_tri
+#print axioms FinInv.TreeL.bt_twin
+#print axioms FinInv.TreeL.isQn_fL
+#print axioms FinInv.TreeL.split_le
+#print axioms FinInv.TreeL.infinite_dim_ST
+#print axioms FinInv.TreeL.Hz_le_iff
+#print axioms FinInv.TreeL.node_seq
+#print axioms FinInv.TreeL.both_zero
+#print axioms FinInv.TreeL.exists_prj
+#print axioms FinInv.TreeL.closedEmbedding
+#print axioms FinInv.TreeL.Comm.exists_seq
+#print axioms FinInv.TreeL.partB
+#print axioms FinInv.TreeL.near_level
+#print axioms FinInv.TreeL.form_le
+#print axioms FinInv.TreeL.comm_of_near
+#print axioms FinInv.TreeL.commutes
+#print axioms FinInv.TreeL.partC
 
 example : FinInv.Tree.stmt_theoremA.{u} := FinInv.Tree.ThmA.theoremA
+example : FinInv.Tree.stmt_corB_a := FinInv.Tree.CorB.corB_a
+example : FinInv.Tree.stmt_corB_b := FinInv.Tree.CorB.corB_b
+example : FinInv.Tree.stmt_corB_c := FinInv.Tree.CorB.corB_c
+example : FinInv.TreeL.stmt_treeL_paper.{u} := FinInv.TreeL.treeL_paper
+example : FinInv.TreeL.stmt_treeL.{u} := FinInv.TreeL.treeL
+example : FinInv.TreeL.stmt_treeL_paper_ab.{u} := FinInv.TreeL.treeL_paper_ab
+example : FinInv.TreeL.stmt_treeL_ab.{u} := FinInv.TreeL.treeL_ab
+example : FinInv.TreeL.stmt_treeL_a.{u} := FinInv.TreeL.treeL_a
 example : FinInv.Tree.stmt_tree := FinInv.Tree.tree_operator
 example : FinInv.Tree.stmt_tree_hyp := FinInv.Tree.Hyp.tree_hyp
 example : FinInv.Tree.stmt_borel := FinInv.Tree.not_borel
